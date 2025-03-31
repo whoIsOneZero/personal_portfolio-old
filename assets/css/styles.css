@@ -5,12 +5,10 @@
   --header-height: 3rem;
   --font-semi: 600;
   /*===== Colors =====*/
-  /*Purple 260 - Red 355 - Blue 224 - Pink 340*/
-  /* HSL color mode */
+ 
   --hue-color: 224;
   --clcolor: #0d1730;
-  /* --hue-color: 12; */
-  --first-color: #06a2c6; /* hsl(var(--hue-color), 89%, 60%); */
+  --first-color: #06a2c6;
   --second-color: hsl(var(--hue-color), 56%, 12%);
   /*===== Font & Typography =====*/
   --body-font: "Poppins", sans-serif;
@@ -47,7 +45,6 @@ html {
 }
 
 body {
-  /* margin: var(--header-height) 0 0 0; */
   font-family: var(--body-font);
   font-size: var(--normal-font-size);
   color: var(--second-color);
@@ -100,15 +97,12 @@ img {
 }
 .section {
   background-color: rgba(0, 0, 0, 0.858);
-  /* Original color: rgba(100, 225, 241, 0.255); */
-  /* padding: 20px; */
+  
   padding-top: 1.5rem;
   padding-bottom: 2rem;
 }
 .section:nth-child(2) {
   background-color: rgba(100, 225, 241, 0.255);
-
-  /* Original b-color: #f2f9ff; */
 }
 .section:nth-child(4) {
   background-color: white;
@@ -320,7 +314,6 @@ img {
 
 .skill-section .skill-brief .description {
   color: whitesmoke;
-  /* Original color: #000000; */
   text-align: center;
 }
 
@@ -340,9 +333,36 @@ img {
 }
 .skill-section .skillset .skill-description .heading {
   font-size: 15px;
-  /* font-weight: 600; */
   color: whitesmoke;
-  /* Original color: #000000; */
+}
+
+.glass-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+.glass-card {
+  width: 280px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+.glass-card:hover {
+  transform: scale(1.05);
+}
+.glass-card img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+.glass-card h5 {
+  font-size: 18px;
+  color: white;
 }
 
 /* ===== PROJECTS =====*/
@@ -557,7 +577,6 @@ img {
     margin-bottom: var(--mb-6);
   }
   .section-title::after {
-    /* width: 80px; */
     top: 3rem;
   }
   .nav {
