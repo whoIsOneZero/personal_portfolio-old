@@ -3,6 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Shallom Ezekiel — wireless communications researcher and software engineer. MSc candidate at Hanbat National University (CCSL), Daejeon. Covert communications, physical-layer security, and secure, practical systems."
+    />
+    <meta name="author" content="Shallom Ezekiel" />
+    <meta
+      property="og:title"
+      content="Shallom Ezekiel — Researcher & Software Engineer"
+    />
+    <meta
+      property="og:description"
+      content="Wireless communications research (covert comms, physical-layer security, B5G/6G optimization) grounded in years of full-stack and security engineering."
+    />
+    <meta property="og:type" content="website" />
+
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
@@ -25,7 +40,6 @@
     <link rel="icon" href="assets/img/name_logo.png" />
 
     <title>Shallom Ezekiel</title>
-    <style></style>
   </head>
   <body>
     <!--===== HEADER =====-->
@@ -47,9 +61,14 @@
               <a href="#skills" class="nav__link">Skills</a>
             </li>
             <li class="nav__item">
+              <a href="#experience" class="nav__link">Experience</a>
+            </li>
+            <li class="nav__item">
+              <a href="#research" class="nav__link">Research</a>
+            </li>
+            <li class="nav__item">
               <a href="#projects" class="nav__link">Projects</a>
             </li>
-
             <li class="nav__item">
               <a href="#contact" class="nav__link">Contact</a>
             </li>
@@ -118,413 +137,669 @@
       </section>
 
       <!--===== ABOUT =====-->
+      <section class="about section" id="about">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="eyebrow">// about</span>
+            <h2 class="sec-title">From building systems to studying them</h2>
+          </header>
 
-      <section class="about section container-fluid" id="about">
-        <h2 class="section-title text-center fw-bold">About</h2>
+          <div class="about__grid">
+            <div class="about__media">
+              <img src="assets/img/about-2.jpeg" alt="Shallom Ezekiel" />
+            </div>
 
-        <div class="about__container bd-grid">
-          <div class="about__img">
-            <img src="assets/img/about-2.jpeg" alt="" />
-          </div>
-          <div>
-            <h2 class="about__subtitle">Shallom Ezekiel</h2>
-            <p class="about__text">
-              I am a software engineer and security researcher with a passion
-              for building innovative solutions that bridge technology and
-              real-world challenges. <br />
-              My goal is to drive technological progress in Ghana and across
-              Africa by applying my expertise in software engineering and
-              cybersecurity.
-              <br />
-              Above all, I aim to inspire others and point them to God through
-              technology and innovation.
-            </p>
+            <div class="about__body">
+              <p>
+                I'm a telecommunications engineer who moved from shipping
+                software into researching the systems underneath it. I'm
+                currently an MSc candidate in Mobile Convergence Engineering at
+                Hanbat National University in Daejeon, South Korea, working in
+                the Cognitive Communication Systems Lab under Prof. Jihwan Moon.
+              </p>
+              <p>
+                My research is in wireless communications and security — covert
+                (low-probability-of-detection) transmission, physical-layer
+                security, and optimization for next-generation (B5G/6G)
+                networks. Before graduate school I spent three years writing
+                full-stack web and mobile software and building security
+                tooling, and I still prototype and measure the systems I study
+                rather than leaving them on paper.
+              </p>
+              <p>
+                I came up through KNUST in Ghana (BSc Telecommunication
+                Engineering, 3.82/4.00) and the ALX full-stack program, and I
+                spent a year teaching penetration testing and network security.
+                Outside the lab, my faith is the center of what I do and shapes
+                how I build and who I build for.
+              </p>
+
+              <ul class="about__facts">
+                <li><span>loc</span> Daejeon, South Korea</li>
+                <li><span>edu</span> MSc Mobile Convergence Eng. · Hanbat</li>
+                <li><span>lab</span> Cognitive Communication Systems Lab</li>
+                <li><span>focus</span> Wireless security · PHY-layer · 6G</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
 
-      <!--===== SKILLS 2 =====-->
-      <section class="skill-section section section-2" id="skills">
-        <h2 class="section-title text-center text-white fw-bold">Skills</h2>
+      <!--===== SKILLS =====-->
+      <section class="skills section section--dark" id="skills">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="eyebrow eyebrow--light">// what I work with</span>
+            <h2 class="sec-title sec-title--light">Skills</h2>
+            <p class="sec-lede">
+              Two tracks that feed each other: the research I do now in wireless
+              systems, and the engineering practice it's built on. Grouped by
+              how I actually use them.
+            </p>
+          </header>
 
-        <div class="skill-brief container">
-          <!-- <h1 class="heading text-center">What I do</h1> -->
-          <p class="description">
-            I have worked on a variety of projects, each showcasing my passion
-            for innovation and high standards. From designing scalable
-            applications to adopting the latest technologies, I strive to
-            deliver impactful solutions. Below are some of the key areas I
-            specialize in:
-          </p>
+          <div class="domains">
+            <article class="domain">
+              <span class="domain__tag">01</span>
+              <h3 class="domain__title">Research &amp; Wireless Systems</h3>
+              <p class="domain__desc">
+                Modeling and optimizing communication under noise, power, and
+                detectability constraints — from theory to simulation.
+              </p>
+              <ul class="chips">
+                <li>Covert / LPD comms</li>
+                <li>Physical-layer security</li>
+                <li>Convex &amp; linear optimization</li>
+                <li>Digital comm systems</li>
+                <li>Antennas &amp; propagation</li>
+                <li>Fluid antenna systems</li>
+                <li>MATLAB</li>
+              </ul>
+            </article>
+
+            <article class="domain">
+              <span class="domain__tag">02</span>
+              <h3 class="domain__title">Machine Learning &amp; AI</h3>
+              <p class="domain__desc">
+                Applied ML for detection and understanding — training, on-device
+                inference, and wiring models into real products.
+              </p>
+              <ul class="chips">
+                <li>Python</li>
+                <li>TensorFlow / TF Lite</li>
+                <li>scikit-learn</li>
+                <li>SVM &amp; classification</li>
+                <li>Computer vision</li>
+                <li>NER / RAG pipelines</li>
+                <li>LLM integration</li>
+              </ul>
+            </article>
+
+            <article class="domain">
+              <span class="domain__tag">03</span>
+              <h3 class="domain__title">Software Engineering</h3>
+              <p class="domain__desc">
+                Full-stack web and cross-platform mobile, with the API,
+                database, and delivery work that keeps them running.
+              </p>
+              <ul class="chips">
+                <li>Flutter / Dart</li>
+                <li>FastAPI</li>
+                <li>REST APIs</li>
+                <li>Firebase</li>
+                <li>MySQL / PostgreSQL</li>
+                <li>Git &amp; CI/CD</li>
+                <li>System design</li>
+              </ul>
+            </article>
+
+            <article class="domain">
+              <span class="domain__tag">04</span>
+              <h3 class="domain__title">Security</h3>
+              <p class="domain__desc">
+                Offensive and defensive work — finding the way in, analyzing
+                malware behavior, and designing protocols that hold up.
+              </p>
+              <ul class="chips">
+                <li>Network &amp; web pentesting</li>
+                <li>Wireless security</li>
+                <li>Dynamic malware analysis</li>
+                <li>Reverse engineering</li>
+                <li>Secure protocol design</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Tools -->
+          <div class="tools">
+            <h3 class="tools__title">
+              <span class="eyebrow eyebrow--light">// toolbox</span>
+            </h3>
+            <div class="tools__grid">
+              <div class="tools__row">
+                <span class="tools__label">languages</span>
+                <ul class="chips chips--mono">
+                  <li>Python</li>
+                  <li>C</li>
+                  <li>Dart</li>
+                  <li>JavaScript</li>
+                  <li>VB.NET</li>
+                  <li>Bash</li>
+                  <li>SQL</li>
+                  <li>MATLAB</li>
+                </ul>
+              </div>
+              <div class="tools__row">
+                <span class="tools__label">frameworks</span>
+                <ul class="chips chips--mono">
+                  <li>Flutter</li>
+                  <li>FastAPI</li>
+                  <li>TensorFlow</li>
+                  <li>scikit-learn</li>
+                  <li>Firebase</li>
+                </ul>
+              </div>
+              <div class="tools__row">
+                <span class="tools__label">security</span>
+                <ul class="chips chips--mono">
+                  <li>Burp Suite</li>
+                  <li>Nmap</li>
+                  <li>Nessus</li>
+                  <li>Wireshark</li>
+                  <li>Cuckoo Sandbox</li>
+                </ul>
+              </div>
+              <div class="tools__row">
+                <span class="tools__label">rf / sim</span>
+                <ul class="chips chips--mono">
+                  <li>Ansys HFSS</li>
+                  <li>Keysight ADS</li>
+                  <li>Cisco Packet Tracer</li>
+                </ul>
+              </div>
+              <div class="tools__row">
+                <span class="tools__label">platform</span>
+                <ul class="chips chips--mono">
+                  <li>Git / GitHub</li>
+                  <li>Linux / Unix</li>
+                  <li>MySQL</li>
+                  <li>PostgreSQL</li>
+                  <li>Figma</li>
+                </ul>
+              </div>
+            </div>
+          </div>
         </div>
+      </section>
 
-        <!-- "Talk to me about" section -->
-        <div class="glass-container container pt-4">
-          <div class="glass-card">
-            <img src="assets/icons/app-dev.png" alt="App Development Icon" />
-            <h5>Cross-Platform App Dev.</h5>
-          </div>
-          <div class="glass-card">
-            <img src="assets/icons/web-dev.png" alt="Web Development Icon" />
-            <h5>Web Development</h5>
-          </div>
-          <div class="glass-card">
-            <img
-              src="assets/icons/backend-dev.png"
-              alt="Backend Development Icon"
-            />
-            <h5>Backend Development</h5>
-          </div>
-          <div class="glass-card">
-            <img
-              src="assets/icons/database-management.png"
-              alt="Database Icon"
-            />
-            <h5>Relational Database Management Systems</h5>
-          </div>
-          <div class="glass-card">
-            <img src="assets/icons/system-design.png" alt="Full-stack Icon" />
-            <h5>Full-Stack System Design Implementation</h5>
-          </div>
-          <div class="glass-card">
-            <img
-              src="assets/icons/cybersecurity-training.png"
-              alt="Cybersecurity Icon"
-            />
-            <h5>Cybersecurity Research and Development</h5>
+      <!--===== EXPERIENCE =====-->
+      <section class="experience section" id="experience">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="eyebrow">// experience</span>
+            <h2 class="sec-title">Where I've worked</h2>
+          </header>
+
+          <div class="timeline">
+            <article class="tl-item">
+              <div class="tl-item__head">
+                <h3>Graduate Research Assistant</h3>
+                <span class="tl-item__meta">Mar 2026 — Present</span>
+              </div>
+              <p class="tl-item__org">
+                Cognitive Communication Systems Lab (CCSL), Hanbat National
+                University · Daejeon, Korea
+              </p>
+              <ul class="tl-item__points">
+                <li>
+                  Research covert (LPD) communication, physical-layer security,
+                  and optimization for next-generation wireless networks under
+                  Prof. Jihwan Moon.
+                </li>
+                <li>
+                  Study LPD transmission with power-domain binary embedding —
+                  jointly optimizing covert-transmission probability, power
+                  ratio, and receiver threshold under noise uncertainty.
+                </li>
+                <li>
+                  Review the practical hardware and channel constraints of
+                  reconfigurable fluid antenna systems (FAS) for beyond-5G/6G.
+                </li>
+              </ul>
+            </article>
+
+            <article class="tl-item">
+              <div class="tl-item__head">
+                <h3>Teaching Assistant — Cybersecurity</h3>
+                <span class="tl-item__meta">Oct 2024 — Sep 2025</span>
+              </div>
+              <p class="tl-item__org">
+                Virtual Infosec Africa Cybersecurity Lab, KNUST · Ghana
+              </p>
+              <ul class="tl-item__points">
+                <li>
+                  Delivered training in Linux administration and web and
+                  wireless penetration testing to 45+ students; prepared course
+                  materials on Linux Essentials and Ethical Hacking.
+                </li>
+                <li>
+                  Introduced 185 first-year students to networking and security
+                  with hands-on Cisco Packet Tracer and Nmap sessions.
+                </li>
+                <li>
+                  Built and maintained the secure lab environments students used
+                  for practical network and application-security exercises.
+                </li>
+              </ul>
+            </article>
+
+            <article class="tl-item">
+              <div class="tl-item__head">
+                <h3>Cybersecurity Intern</h3>
+                <span class="tl-item__meta">Sep 2023 — Oct 2023</span>
+              </div>
+              <p class="tl-item__org">
+                Virtual Infosec Africa Cybersecurity Lab, KNUST · Ghana
+              </p>
+              <ul class="tl-item__points">
+                <li>
+                  Identified system vulnerabilities through penetration testing
+                  and deployed countermeasures across test infrastructure.
+                </li>
+                <li>
+                  Wrote Python security tooling — a web vulnerability scanner,
+                  an image-encryption utility, a keylogger, and a network packet
+                  analyzer.
+                </li>
+              </ul>
+            </article>
+
+            <article class="tl-item">
+              <div class="tl-item__head">
+                <h3>Programming Tutor</h3>
+                <span class="tl-item__meta">Aug 2024 — Present</span>
+              </div>
+              <p class="tl-item__org">Py4High · Ghana</p>
+              <ul class="tl-item__points">
+                <li>
+                  Designed a Python and software-development curriculum for high
+                  school students and recent graduates.
+                </li>
+                <li>
+                  Mentored students one-on-one through coding fundamentals and
+                  version control with Git/GitHub.
+                </li>
+              </ul>
+            </article>
           </div>
         </div>
+      </section>
 
-        <div class="skillset row pt-5 pb-3">
-          <!-- <h3 class="text-center text-white fw-bold mb-4">Tools:</h3> -->
-          <h3 class="section-title text-center text-white fw-bold">Tools:</h3>
-          <div class="bd-grid_skills">
-            <div class="col-12">
-              <div class="row">
-                <div class="col-12 col-sm-6">
-                  <div class="row">
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img
-                            src="assets/img/skills/html-and-css.png"
-                            alt=""
-                          />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">HTML 5 & CSS 3</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img src="assets/img/skills/js.png" alt="" />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">Vanilla JavaScript</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-12 col-sm-6">
-                  <div class="row">
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img
-                            src="assets/img/skills/python-prog-icon.png"
-                            alt=""
-                          />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">Python Programming</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img
-                            src="assets/img/skills/dart-prog-icon.png"
-                            alt=""
-                          />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">Dart Programming</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+      <!--===== RESEARCH & PUBLICATIONS =====-->
+      <section class="research section section--soft" id="research">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="eyebrow">// research &amp; publications</span>
+            <h2 class="sec-title">What I'm studying</h2>
+          </header>
+
+          <div class="research__grid">
+            <div class="research__main">
+              <p class="research__lede">
+                My work sits where wireless communications meets security: how
+                to transmit reliably when the transmission itself must stay
+                hidden, and how to push physical-layer guarantees into the
+                networks that come after 5G. I pair analytical modeling with
+                simulation, and I lean on an engineering background to keep the
+                assumptions honest.
+              </p>
+
+              <ul class="chips">
+                <li>Covert / LPD communication</li>
+                <li>Physical-layer security</li>
+                <li>Optimization for B5G/6G</li>
+                <li>Fluid antenna systems</li>
+                <li>AI-driven cybersecurity</li>
+              </ul>
+
+              <h3 class="research__sub">Selected directions</h3>
+              <ul class="research__list">
+                <li>
+                  <strong
+                    >LPD transmission with power-domain binary embedding</strong
+                  >
+                  — maximizing the joint probability of covert transmission and
+                  successful decoding under noise uncertainty.
+                </li>
+                <li>
+                  <strong
+                    >Practical constraints in reconfigurable fluid antenna
+                    systems</strong
+                  >
+                  — surveying hardware and channel limits for beyond-5G/6G
+                  deployment.
+                </li>
+                <li>
+                  <strong>Crypto-ransomware detection</strong> (undergraduate
+                  thesis) — an SVM-based system reaching 98% accuracy and 97%
+                  precision, with hybrid malware analysis and real-time
+                  mitigation.
+                </li>
+              </ul>
+
+              <h3 class="research__sub">Publications &amp; presentations</h3>
+              <ol class="pubs">
+                <li class="pub">
+                  <p class="pub__title">
+                    A Review of Practical Constraints in Reconfigurable Fluid
+                    Antenna Systems
+                  </p>
+                  <p class="pub__meta">
+                    S. Ezekiel and J. Moon · KIEES Conference on Radio Waves and
+                    Wireless Communications (RSCC 2026), Chungnam National
+                    University, Daejeon · Oct 2026
+                  </p>
+                </li>
+                <li class="pub">
+                  <p class="pub__title">
+                    Low-Probability-of-Detection Transmission with Power-Domain
+                    Binary Embedding
+                  </p>
+                  <p class="pub__meta">
+                    S. Ezekiel, R. Khan, and J. Moon · IEEE VTS Asia Pacific
+                    Wireless Communications Symposium (APWCS 2026), Invited
+                    Paper Session, Soongsil University, Seoul · Aug 2026
+                  </p>
+                </li>
+                <li class="pub">
+                  <p class="pub__title">
+                    Sensing Solution for AI and for Sustainability: FarmNETS
+                    Mobile Application
+                  </p>
+                  <p class="pub__meta">
+                    S. Ezekiel et al. · IEEE Instrumentation and Measurement
+                    Society Symposium, KNUST · Jul 2024
+                  </p>
+                </li>
+              </ol>
             </div>
-            <div class="w-100"></div>
-            <div class="col-12">
-              <div class="row">
-                <div class="col-12 col-sm-6">
-                  <div class="row">
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img
-                            src="assets/img/skills/flutter-icon.png"
-                            alt=""
-                          />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">Flutter</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img
-                            src="assets/img/skills/google-firebase-icon.png"
-                            alt=""
-                          />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">Firebase</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-12 col-sm-6">
-                  <div class="row">
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img
-                            src="assets/img/skills/fastapi-seeklogo.png"
-                            alt=""
-                          />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">Fast API</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img src="assets/img/skills/git-icon.png" alt="" />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">Git</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+
+            <aside class="research__aside">
+              <div class="panel">
+                <h3 class="panel__title">Honors &amp; Awards</h3>
+                <ul class="panel__list">
+                  <li>
+                    <strong>Top 100 Innovator</strong> — Google Developer
+                    Students' Challenge 2024 (global)
+                  </li>
+                  <li>
+                    <strong>Quarterfinalist</strong> — A2SV Hackathon for Africa
+                    2024
+                  </li>
+                  <li>
+                    <strong>Participant</strong> — NASA International Space Apps
+                    Challenge 2024
+                  </li>
+                  <li>
+                    <strong>2× Provost's Honor List</strong> — College of
+                    Engineering, KNUST (2021, 2022)
+                  </li>
+                </ul>
               </div>
-            </div>
-            <div class="w-100"></div>
-            <div class="col-12">
-              <div class="row">
-                <div class="col-12 col-sm-6">
-                  <div class="row">
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img src="assets/img/skills/c-icon.png" alt="" />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">C Programming</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img src="assets/img/skills/mysql.png" alt="" />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">MySQL</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-12 col-sm-6">
-                  <div class="row">
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img src="assets/img/skills/vs-icon.png" alt="" />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">VB .NET</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="col-6">
-                      <div class="d-flex flex-column align-items-center">
-                        <div class="skill-image">
-                          <img src="assets/img/skills/database.png" alt="" />
-                        </div>
-                        <div class="skill-description">
-                          <p class="heading text-center">
-                            Relational Databases
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+
+              <div class="panel">
+                <h3 class="panel__title">Certifications</h3>
+                <ul class="panel__list panel__list--tight">
+                  <li>Google Cybersecurity Professional Certificate</li>
+                  <li>Ethical Hacking Nanodegree — Udacity</li>
+                  <li>Full-Stack Software Engineering — ALX</li>
+                  <li>Huawei Certified ICT Associate (R&amp;S, Data Comms)</li>
+                  <li>Cybersecurity Trainer — VIA Lab, KNUST</li>
+                </ul>
               </div>
-            </div>
+            </aside>
           </div>
         </div>
       </section>
 
       <!--===== PROJECTS =====-->
-      <section class="projects section pb-5" id="projects">
-        <h2 class="section-title text-center fw-bold">Projects</h2>
-        <div class="container">
-          <div class="row">
-            <!-- Project 1 -->
-            <div class="col-md-6 mb-4">
-              <div class="projects-item">
-                <img
-                  src="assets/img/projects/farmnets_1.png"
-                  alt="Project 1"
-                  class="projects-item__img img-fluid"
-                />
-                <div class="projects-item__layer">
-                  <h3>FarmNETS</h3>
-                  <p>
-                    An inclusive platform for smallholder farmers and extension
-                    officers featuring an AI-powered chatbot, voice mode, and
-                    local language support for sustainable farming.
-                  </p>
-                  <a
-                    href="https://github.com/whoIsOneZero"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-6 mb-4">
-              <div class="projects-item">
-                <img
-                  src="assets/img/projects/spotify_clone.png"
-                  alt="Project 1"
-                  class="projects-item__img img-fluid"
-                />
-                <div class="projects-item__layer">
-                  <h3>Spotify Clone</h3>
-                  <p>
-                    A visually stunning and fully responsive Spotify UI clone
-                    built using Flutter. This web-based application replicates
-                    the sleek design and intuitive user experience of the
-                    official Spotify app.
-                  </p>
-                  <a
-                    href="https://github.com/whoIsOneZero/spotify_clone"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
+      <section class="projects section" id="projects">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="eyebrow">// projects</span>
+            <h2 class="sec-title">Things I've built</h2>
+            <p class="sec-lede">
+              A few that I keep coming back to — across security research,
+              applied ML, and product work.
+            </p>
+          </header>
 
-            <div class="col-md-6 mb-4">
-              <div class="projects-item">
-                <img
-                  src="assets/img/projects/radregpay-2.jpg"
-                  alt="Project 1"
-                  class="projects-item__img img-fluid"
-                />
-                <div class="projects-item__layer">
-                  <h3>Radregpay</h3>
-                  <p>
-                    A student registration and fee payment system designed for
-                    Radford University College to streamline processes and
-                    improve accessibility.
-                  </p>
-                  <a
-                    href="https://github.com/whoIsOneZero"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-6 mb-4">
-              <div class="projects-item">
+          <div class="proj-grid">
+            <article class="proj">
+              <div class="proj__media">
                 <img
                   src="assets/img/projects/ransom_shield.png"
-                  alt="Project 3"
-                  class="projects-item__img img-fluid"
+                  alt="RansomShield"
                 />
-                <div class="projects-item__layer">
+              </div>
+              <div class="proj__body">
+                <div class="proj__head">
                   <h3>RansomShield</h3>
-                  <p>
-                    A ransomware detection and mitigation tool that uses machine
-                    learning and dynamic malware analysis to identify and
-                    counter crypto-ransomware threats. It integrates with Cuckoo
-                    Sandbox for deep behavioral analysis and employs a Support
-                    Vector Machine (SVM) model for accurate ransomware
-                    classification.
-                  </p>
                   <a
                     href="https://github.com/whoIsOneZero/ransomware_detection_mitigation"
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label="RansomShield on GitHub"
                   >
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i
-                  ></a>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
                 </div>
+                <p>
+                  Crypto-ransomware detection and mitigation (undergraduate
+                  thesis). An SVM model reaching 98% accuracy with dynamic
+                  malware analysis via Cuckoo Sandbox, packaged as a lightweight
+                  Python app.
+                </p>
+                <ul class="chips chips--sm">
+                  <li>Python</li>
+                  <li>scikit-learn</li>
+                  <li>Cuckoo Sandbox</li>
+                  <li>SVM</li>
+                </ul>
               </div>
-            </div>
+            </article>
+
+            <article class="proj">
+              <div class="proj__media">
+                <img src="assets/img/projects/farmnets_1.png" alt="FarmNETS" />
+              </div>
+              <div class="proj__body">
+                <div class="proj__head">
+                  <h3>FarmNETS</h3>
+                  <a
+                    href="https://github.com/whoIsOneZero"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="FarmNETS on GitHub"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+                <p>
+                  A voice-accessible advisory app for smallholder farmers, with
+                  an LLM assistant, crop-disease detection, and support for five
+                  local languages. Top 100 at the 2024 Google Developer
+                  Students' Challenge.
+                </p>
+                <ul class="chips chips--sm">
+                  <li>Flutter</li>
+                  <li>LLM / NLP API</li>
+                  <li>Computer vision</li>
+                  <li>Firebase</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="proj">
+              <div class="proj__media">
+                <img
+                  src="assets/img/projects/radregpay-2.jpg"
+                  alt="Radregpay"
+                />
+              </div>
+              <div class="proj__body">
+                <div class="proj__head">
+                  <h3>Radregpay</h3>
+                  <a
+                    href="https://github.com/whoIsOneZero"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Radregpay on GitHub"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+                <p>
+                  A secure course-registration and fee-payment platform for
+                  Radford University College, with encrypted transactions and
+                  layered authentication for safe student payments.
+                </p>
+                <ul class="chips chips--sm">
+                  <li>Flutter</li>
+                  <li>FastAPI</li>
+                  <li>Encryption</li>
+                  <li>Auth</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="proj">
+              <div class="proj__media">
+                <img
+                  src="assets/img/projects/spotify_clone.png"
+                  alt="Spotify UI clone"
+                />
+              </div>
+              <div class="proj__body">
+                <div class="proj__head">
+                  <h3>Spotify UI Clone</h3>
+                  <a
+                    href="https://github.com/whoIsOneZero/spotify_clone"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Spotify clone on GitHub"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+                <p>
+                  A fully responsive, pixel-faithful rebuild of the Spotify
+                  interface in Flutter — a study in layout, theming, and
+                  component structure for cross-platform UI.
+                </p>
+                <ul class="chips chips--sm">
+                  <li>Flutter</li>
+                  <li>Dart</li>
+                  <li>Responsive UI</li>
+                </ul>
+              </div>
+            </article>
           </div>
+
+          <p class="proj-more">
+            More on
+            <a
+              href="https://github.com/whoisonezero"
+              target="_blank"
+              rel="noopener noreferrer"
+              >github.com/whoisonezero</a
+            >
+          </p>
         </div>
       </section>
 
       <!--===== CONTACT =====-->
-      <section class="contact section section-2" id="contact">
-        <h1 class="section-title text-center fw-bold">Contact</h1>
+      <section class="contact section section--dark" id="contact">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="eyebrow eyebrow--light">// contact</span>
+            <h2 class="sec-title sec-title--light">Get in touch</h2>
+          </header>
 
-        <div class="contact__container bd-grid">
-          <form name="submit-to-google-sheet" class="contact__form">
-            <input
-              type="text"
-              name="Name"
-              placeholder="Name"
-              class="contact__input"
-              required
-            />
-            <input
-              type="email"
-              name="Email"
-              placeholder="Email"
-              class="contact__input"
-              required
-            />
-            <textarea
-              name="Message"
-              id=""
-              placeholder="Your message"
-              rows="4"
-              style="resize: none"
-              class="contact__input"
-              required
-            ></textarea>
-            <input type="submit" value="Send" class="contact__button button" />
-          </form>
-          <p id="msg" style="color: green; margin-top: 10px"></p>
+          <div class="contact__grid">
+            <div class="contact__intro">
+              <p>
+                Open to research collaboration, graduate and industry
+                opportunities, and good engineering problems. Drop a message and
+                I'll get back to you.
+              </p>
+              <ul class="contact__details">
+                <li>
+                  <i class="bx bx-envelope"></i>
+                  <a href="mailto:ezekielshallom1@gmail.com"
+                    >ezekielshallom1@gmail.com</a
+                  >
+                </li>
+                <li>
+                  <i class="bx bx-map"></i>
+                  <span>Daejeon, South Korea</span>
+                </li>
+              </ul>
+              <div class="contact__social">
+                <a
+                  href="https://www.linkedin.com/in/shallom-ezekiel-59568a216/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  ><i class="bx bxl-linkedin"></i
+                ></a>
+                <a
+                  href="https://github.com/whoisonezero"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  ><i class="bx bxl-github"></i
+                ></a>
+                <a
+                  href="https://x.com/this_shalom"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="X"
+                  ><i class="fa-solid fa-x"></i
+                ></a>
+              </div>
+            </div>
+
+            <form name="submit-to-google-sheet" class="contact__form">
+              <input
+                type="text"
+                name="Name"
+                placeholder="Name"
+                class="contact__input"
+                required
+              />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Email"
+                class="contact__input"
+                required
+              />
+              <textarea
+                name="Message"
+                placeholder="Your message"
+                rows="4"
+                class="contact__input"
+                required
+              ></textarea>
+              <input
+                type="submit"
+                value="Send"
+                class="contact__button button"
+              />
+              <p id="msg"></p>
+            </form>
+          </div>
         </div>
       </section>
     </main>
@@ -540,6 +815,7 @@
         >
           whoIsOneZero
         </a>
+        · Shallom Ezekiel
       </p>
     </footer>
 
@@ -548,7 +824,6 @@
 
     <!--===== MAIN JS =====-->
     <script src="assets/js/main.js"></script>
-
     <script src="assets/js/submit_contact_form.js"></script>
 
     <!-- Floating "Back to Top" button -->
@@ -558,12 +833,10 @@
 
     <!-- ===== Scripts ===== -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/scripts.js"></script>
 
     <script>
       var mybutton = document.getElementById("backToTopBtn");
 
-      //user scrolls down 20px from the top of the document, show the button
       window.onscroll = function () {
         if (
           document.body.scrollTop > 20 ||
@@ -575,7 +848,6 @@
         }
       };
 
-      // user clicks on the button, scroll to the top of the document
       function topFunction() {
         document.body.scrollTop = 0;
         document.documentElement.scrollTop = 0;

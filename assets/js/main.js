@@ -47,24 +47,43 @@ const scrollActive = () => {
 window.addEventListener("scroll", scrollActive);
 
 /*===== SCROLL REVEAL ANIMATION =====*/
-const sr = ScrollReveal({
-  origin: "top",
-  distance: "60px",
-  duration: 2000,
-  delay: 200,
-  //     reset: true
-});
+if (typeof ScrollReveal !== "undefined") {
+  const sr = ScrollReveal({
+    origin: "top",
+    distance: "28px",
+    duration: 650,
+    delay: 120,
+    easing: "cubic-bezier(0.2, 0.7, 0.2, 1)",
+    reset: false,
+  });
 
-/* sr.reveal(".home__data, .about__img, .skills__subtitle, .skills__text", {});
-sr.reveal(".home__img, .about__subtitle, .about__text, .skills__img", {
-  delay: 400,
-}); */
-sr.reveal(".home__data, .about__img, .skill-description", {});
-sr.reveal(".home__img, .about__subtitle, .about__text, .skill-image", {
-  delay: 400,
-});
-sr.reveal(".home__social-icon", { interval: 200 });
-// sr.reveal(".skills__data, .projects__img, .contact__input", { interval: 200 });
-sr.reveal(".skills__data, .projects-item__img, .contact__input", {
-  interval: 200,
-});
+  // Home
+  sr.reveal(".home__data", {});
+  sr.reveal(".home__img", { delay: 250, origin: "bottom" });
+  sr.reveal(".home__social-icon", { interval: 120, origin: "bottom" });
+
+  // Section headers
+  sr.reveal(".sec-head", {});
+
+  // About
+  sr.reveal(".about__media", { origin: "left" });
+  sr.reveal(".about__body", { origin: "right" });
+
+  // Skills
+  sr.reveal(".domain", { interval: 90 });
+  sr.reveal(".tools__row", { interval: 80 });
+
+  // Experience
+  sr.reveal(".tl-item", { interval: 90, origin: "bottom" });
+
+  // Research
+  sr.reveal(".research__main", { origin: "left" });
+  sr.reveal(".panel", { interval: 100, origin: "right" });
+
+  // Projects
+  sr.reveal(".proj", { interval: 90, origin: "bottom" });
+
+  // Contact
+  sr.reveal(".contact__intro", { origin: "left" });
+  sr.reveal(".contact__form", { origin: "right" });
+}
